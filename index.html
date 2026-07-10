@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Food Advertisement</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff5eb;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.content{
+    max-width:700px;
+}
+
+.content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration:none;
+    background:#ff5722;
+    color:white;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e64a19;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:70px 20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    text-align:center;
+    margin:15px 0;
+    color:#ff5722;
+}
+
+.card p{
+    text-align:center;
+    padding:0 15px 20px;
+    color:#555;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+    <div class="content">
+        <h1>🍕 Delicious Pizza</h1>
+        <p>Hot • Fresh • Cheesy<br>Get 30% OFF on your first order!</p>
+        <a href="#" class="btn">Order Now</a>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Pizza">
+        <h2>Italian Pizza</h2>
+        <p>Loaded with fresh cheese, vegetables, and premium toppings.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="Burger">
+        <h2>Juicy Burger</h2>
+        <p>Perfectly grilled patties with crispy lettuce and fresh sauces.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=600&q=80" alt="Pasta">
+        <h2>Creamy Pasta</h2>
+        <p>Rich, creamy, and made with authentic Italian flavors.</p>
+    </div>
+
+</section>
+
+<footer>
+    <h2>🍽️ Foodie's Restaurant</h2>
+    <p>📞 +91 98765 43210 | 📍 Your City</p>
+</footer>
+
+</body>
+</html>
